@@ -1,0 +1,18 @@
+{
+  "annotations": { "list": [] },
+  "editable": true,
+  "panels": [
+    {
+      "title": "HTTP Requests Total",
+      "type": "graph",
+      "targets": [{ "expr": "http_requests_total", "legendFormat": "{{status}}" }]
+    },
+    {
+      "title": "CPU Usage",
+      "type": "graph",
+      "targets": [{ "expr": "process_cpu_seconds_total" }]
+    }
+  ],
+  "schemaVersion": 18,
+  "title": "TaskManager Dashboard"
+}
