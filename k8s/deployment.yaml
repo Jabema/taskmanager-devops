@@ -22,6 +22,7 @@ spec:
       containers:
         - name: taskmanager
           image: jabema/taskmanager:latest
+          imagePullPolicy: Never # <--- ESTA ES LA LÍNEA NUEVA
           ports:
             - containerPort: 3000
           resources:
