@@ -1,0 +1,21 @@
+Datos que ya tenemos confirmados:
+sonar.projectKey: Jabema_taskmanager-devops (lo vimos en la URL).
+
+sonar.organization: jabema (lo vimos en la pantalla de creación).
+
+SONAR_TOKEN: El que acabes de generar.
+
+Crea un secreto de GitHub
+En tu repositorio de GitHub, 
+ve a Configuración > Secretos y variables > Acciones (Se abre en una pestaña nueva)y crea un nuevo secreto con los siguientes detalles:
+
+En el campo Nombre , ingrese: SONAR_TOKEN
+ 
+En el campo Valor , introduzca : 54e8c42cfc8df4f22916bab387a0e5a11a651000
+
+
+Token de Snyk
+snyk_uat.1fcad39e.eyJlIjoxODAxMjgxODQwLCJoIjoic255ay5pbyIsImoiOiJBYUpKaC1XM25Kb0Z6Q0QwczRRanRRIiwicyI6Imp5LVFuU0lEVG9lbGNHa2x4eVZiZXciLCJ0aWQiOiJBQUFBQUFBQUFBQUFBQUFBQUFBQUFBIn0.XzaoXVwWyFli0P_sTbK-DZ6Z3JcrFlZu25DlGgHjgaaeV8eui98EhW_leAYtUAgSNLneGBxgya8eW5T6Qn3ZBA
+
+
+ 
