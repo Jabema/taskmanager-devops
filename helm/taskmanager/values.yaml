@@ -1,7 +1,7 @@
-}replicaCount: 2
+replicaCount: 2
 
 image:
-  repository: TU_USUARIO_DOCKERHUB/taskmanager
+  repository: jabema11/taskmanager
   tag: "latest"
   pullPolicy: Always
 
