@@ -1,0 +1,9 @@
+replicaCount: 3
+image:
+  tag: "1.0-k8s"
+service:
+  type: LoadBalancer
+resources:
+  limits:
+    memory: "256Mi"
+    cpu: "200m"
