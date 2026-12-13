@@ -1,9 +1,9 @@
-replicaCount: 2
+}replicaCount: 2
 
 image:
-  repository: taskmanager
-  tag: "1.0-k8s"
-  pullPolicy: IfNotPresent
+  repository: TU_USUARIO_DOCKERHUB/taskmanager
+  tag: "latest"
+  pullPolicy: Always
 
 service:
   type: NodePort
@@ -31,4 +31,4 @@ probes:
 prometheus:
   scrape: "true"
   port: "3000"
-  path: /metrics
+  path: "/metrics"
